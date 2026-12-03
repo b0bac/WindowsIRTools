@@ -6,6 +6,8 @@ WinHunter 是一款参考 PCHunter 能力定位、面向 **Windows 7 SP1 x64 ~ W
 
 > **使用与技术文档**：[docs/WinHunter-manual-zh-CN.pdf](docs/WinHunter-manual-zh-CN.pdf)（PDF，含界面截图）——逐页功能说明与风险判定、命令行与自检、内核驱动的启用、技术原理、编译构建与常见问题。
 
+> **下载**：编译好的 `WinHunter.exe`（单个绿色文件，内核驱动 `WinHunterDrv.sys` 已内嵌其中，不需要单独下载）见 [Releases](https://github.com/b0bac/WindowsIRTools/releases)，文件大小与 SHA-256 以发布说明为准。
+
 ---
 
 ## 一、核心功能模块

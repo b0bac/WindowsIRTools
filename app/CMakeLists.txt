@@ -31,7 +31,8 @@ target_compile_definitions(WinHunter PRIVATE
   _CRT_SECURE_NO_WARNINGS PSAPI_VERSION=1)
 target_compile_options(WinHunter PRIVATE /W4 /WX /permissive- /utf-8 /Zc:__cplusplus /Gw /Gy /Zi)
 target_link_options(WinHunter PRIVATE
-  /GUARD:CF /DYNAMICBASE /NXCOMPAT /OPT:REF /OPT:ICF /DEBUG:FULL /SUBSYSTEM:WINDOWS,6.01 /MANIFESTUAC:NO)
+  /GUARD:CF /DYNAMICBASE /NXCOMPAT /OPT:REF /OPT:ICF /DEBUG:FULL /SUBSYSTEM:WINDOWS,6.01 /MANIFESTUAC:NO
+  /PDBALTPATH:%_PDB%)  # the debug directory names the PDB file only, not the build machine's path to it
 
 target_link_libraries(WinHunter PRIVATE
   comctl32 user32 gdi32 comdlg32 advapi32 shell32 shlwapi ole32 oleaut32 uuid dbghelp
